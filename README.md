@@ -20,7 +20,7 @@ sudo pacman -S --needed pipewire git fish swww waybar kitty hyprland wofi bluema
 
 ## install
 ```bash
-git clone https://github.com/larpmaxxer/dotfiles
+git clone https://github.com/exiledq/dotfiles
 cp ~/dotfiles/config.fish ~/.config/fish/
 cp ~/dotfiles/config.jsonc ~/.config/waybar
 cp ~/dotfiles/style.css ~/.config/waybar
