@@ -1,4 +1,4 @@
-# 🖤 dotfiles
+# dotfiles
 
 my personal arch linux rice using:
 - hyprland
@@ -6,19 +6,19 @@ my personal arch linux rice using:
 - kitty
 - fish
 
-## 📦 contents
+## contents
 - `config/hypr/` → hyprland config
 - `config/waybar/` → waybar config
 - `config/kitty/` → kitty config
 - `config/fish/` → fish shell config
 
-## 📦 needed packages
+## needed packages
 
 ```
 sudo pacman -S --needed pipewire git fish swww waybar kitty hyprland wofi blueman bluez bluez-utils grim slurp
 ```
 
-## 🚀 install
+## install
 ```bash
 git clone https://github.com/larpmaxxer/dotfiles
 cp ~/dotfiles/config.fish ~/.config/fish/
